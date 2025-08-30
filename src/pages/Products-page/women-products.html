@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/src/output.css">
+</head>
+<body class="h-screen">
+     <button
+      id="scrollTopBtn"
+      style="
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 5px 15px;
+        background-color: #932727;
+        color: white;
+        border: none;
+        /* border-radius: 9999px; */
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s;
+        z-index: 100;
+      "
+    >
+      ↑
+    </button>
+    <header class="top-0 left-0">
+        <nav class="flex justify-between items-center p-5 bg-white shadow-md">
+            <div class="logo text-2xl font-bold">
+                <span style="color: #ef4444; font-size: 35px">F</span>ashion
+            </div>
+            <!-- Hamburger Icon (hidden on larger screens) -->
+            <div class="block md:hidden">
+                <button id="menu-btn" class="text-3xl focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+            <!-- Navigation (hidden on mobile, visible on larger screens) -->
+            <div>
+        <ul class="flex justify-start font-bold gap-14 text-[16px] mt-5 ml-6 " >
+            <li><a href="new-products.html" class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out">NEW</a></li>
+            <li><a href="men-products.html" class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out">MEN</a></li>
+            <li><a href="women-products.html" class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out">WOMEN</a></li>
+            <li><a href="kids-products.html" class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out">KIDS</a></li>
+        </ul>
+    </div>
+        </nav>
+    </header>
+
+    
+
+    <h1 class="text-[28px] font-bold text-center mt-10"> WOMEN'S CLOTHES</h1>
+    <div class="grid-layout2 grid-cols-4  grid-rows-custom2 m-10 gap-x-12 gap-y-20  translate-y-14">
+        <div class="img5 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img1.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-slate-500 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-orange-300 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                
+                </div>
+                <div class="text-left">
+                    <span>Dark Red Embroidered Lehenga</span>
+                    <span class="font-bold">$299.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img6 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img6.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-rose-600 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                   
+                </div>
+                <div class="text-left">
+                    <span>Dark Red Embroidered Lehenga</span>
+                    <span class="font-bold block">$299.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img7 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img3.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-zinc-700 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black "></div>
+                    <div class="rounded-full bg-blue-950 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Whitely Pleated Skirt</span>
+                    <span class="font-bold block">$59.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img8 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img4.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-blue-300 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-pink-500 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Women Leather Jacket</span>
+                    <span class="font-bold block">$89.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img9 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img5.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-amber-400 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-slate-600 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-orange-200 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Women Big Hand Shirt</span>
+                    <span class="font-bold block">$49.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img10 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img2.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-pink-800 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    
+                </div>
+                <div class="text-left">
+                    <span>Women Formal Top & Jeans</span>
+                    <span class="font-bold block">$119.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img11 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img7.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-orange-200 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-slate-400 w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                
+                </div>
+                <div class="text-left">
+                    <span>Women Denim Jacket</span>
+                    <span class="font-bold block">$69.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img12 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img8.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Women Short Skirt</span>
+                    <span class="font-bold block">$49.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img13 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img9.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Women Denim Jeans</span>
+                    <span class="font-bold block">$49.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img14 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img10.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Ankle Column Skirt</span>
+                    <span class="font-bold block">$38.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img15 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img11.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Women Frock</span>
+                    <span class="font-bold block">$39.00</span>
+                </div>
+            </button>
+        </div>
+        <div class="img16 ">
+            <button class="w-full h-full">
+                <div class="bg-[url('./img/img-product/Women/img12.jpg')] w-full h-[350px] bg-cover bg-center " ></div>
+                <div class="flex h-[35px] gap-3 items-center mt-[15px]">
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>
+                    <div class="rounded-full bg-black w-[20px] h-[20px] relative hover:ring-2 hover:ring-offset-2 hover:ring-black"></div>    
+                </div>
+                <div class="text-left">
+                    <span>Women Light Cotton Silk top</span>
+                    <span class="font-bold block">$59.00</span>
+                </div>
+            </button>
+        </div>     
+    </div>
+    <div class="flex justify-center mt-40 mb-20">
+        <button class="w-32 h-8 bg-rose-700 text-white " >
+            SHOW MORE
+        </button>
+   </div> 
+</div>
+
+<!--Footer-->
+
+<div class="footer">
+<footer style="background-color: #111827; color: #e5e7eb; padding: 3rem 1rem;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 2rem;">
+
+    <!-- Logo & About -->
+    <div style="flex: 1 1 250px;">
+      <h2 style="font-size: 1.5rem; font-weight: bold; color: white; margin-bottom: 1rem;">Fashion</h2>
+      <p style="color: #9ca3af;">Trendy and stylish clothing for men, women, and kids. Stay fashionable every day.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div style="flex: 1 1 150px;">
+      <h3 style="font-size: 1rem; font-weight: bold; color: white; margin-bottom: 1rem;">Quick Links</h3>
+      <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Home</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Shop</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">About Us</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Service -->
+    <div style="flex: 1 1 150px;">
+      <h3 style="font-size: 1rem; font-weight: bold; color: white; margin-bottom: 1rem;">Customer Service</h3>
+      <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Shipping</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Returns</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">FAQ</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter & Social -->
+    <div style="flex: 1 1 250px;">
+      <h3 style="font-size: 1rem; font-weight: bold; color: white; margin-bottom: 1rem;">Subscribe</h3>
+      <p style="color: #9ca3af; margin-bottom: 1rem;">Get updates on new arrivals and exclusive offers.</p>
+      <form style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+        <input type="email" placeholder="Your email" style="flex: 1; padding: 0.5rem; border-radius: 0.375rem; border: none;">
+        <button style="background-color: #b41313; color: white; padding: 0.5rem 1rem; border-radius: 0.375rem; border: none; cursor: pointer;">Subscribe</button>
+      </form>
+
+      <!-- Social Media Images -->
+      <div style="display: flex; gap: 0.5rem; margin-top: 1.5rem;">
+        <a href="#"><img src="/src/img/facebook.png" alt="Facebook" style="width: 20px; cursor: pointer;"></a>
+        <a href="#"><img src="/src/img/instagram.png" alt="Instagram" style="width: 20px; cursor: pointer;"></a>
+        <a href="#"><img src="/src/img/youtube.png" alt="Twitter" style="width: 20px;  cursor: pointer;"></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div style="margin-top: 3rem; border-top: 1px solid #374151; padding-top: 1.5rem; text-align: center; color: #6b7280; font-size: 0.875rem;">
+    &copy; 2025 Fashion. All rights reserved.
+  </div>
+</footer>
+ 
+      </div>
+      <script src="script.js"></script>
+
+</body>
+</html>

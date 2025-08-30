@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/output.css" />
+    <title>Products</title>
+    <style>
+      .fade {
+        animation: fade 1.5s;
+      }
+
+      @keyframes fade {
+        from {
+          opacity: 0.4;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="w-full overflow-x-hidden">
+    <!--Navigation-->
+
+    <button
+      id="scrollTopBtn"
+      style="
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        padding: 5px 15px;
+        background-color: #932727;
+        color: white;
+        border: none;
+        /* border-radius: 9999px; */
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s;
+        z-index: 100;
+      "
+    >
+      ↑
+    </button>
+    <header class="top-0 left-0">
+      <nav class="flex justify-between items-center p-5 shadow-md">
+        <div class="logo text-2xl font-bold">
+          <span style="color: #ef4444; font-size: 35px">F</span>ashion
+        </div>
+        <!-- Hamburger Icon (hidden on larger screens) -->
+        <div class="block md:hidden">
+          <button id="menu-btn" class="text-3xl focus:outline-none">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+        <!-- Navigation (hidden on mobile, visible on larger screens) -->
+        <ul class="flex justify-start font-bold gap-14 text-[16px] mt-5 ml-6">
+          <li>
+            <a
+              href="new-products.html"
+              class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out"
+              >NEW</a
+            >
+          </li>
+          <li>
+            <a
+              href="men-products.html"
+              class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out"
+              >MEN</a
+            >
+          </li>
+          <li>
+            <a
+              href="women-products.html"
+              class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out"
+              >WOMEN</a
+            >
+          </li>
+          <li>
+            <a
+              href="kids-products.html"
+              class="relative inline-block text-black after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-full after:h-0.5 after:rounded-md after:scale-x-0 after:origin-left hover:after:scale-x-100 hover:after:bg-rose-700 transition-transform duration-300 ease-in-out"
+              >KIDS</a
+            >
+          </li>
+        </ul>
+
+        <!-- Mobile Menu (hidden by default, shown when clicked) -->
+        <ul
+          id="mobile-menu"
+          class="hidden flex-col list-none bg-white absolute w-full top-20 left-0 text-center shadow-md md:hidden z-10"
+        >
+          <li class="border-b-2 py-2 hover:text-primary">
+            <a href="./index.html">Home</a>
+          </li>
+          <li class="border-b-2 py-2 hover:text-primary">
+            <a href="./products.html">Products</a>
+          </li>
+          <li class="border-b-2 py-2 hover:text-primary">
+            <a href="./aboutus.html">About Us</a>
+          </li>
+          <li class="border-b-2 py-2 hover:text-primary">
+            <a href="./contact.html">Contact Us</a>
+          </li>
+          <li class="border-b-2 py-2">
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+          </li>
+          <li class="py-2 hover:text-primary">
+            <a href="./login.html">Login</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!--Second Navigation-->
+
+    <h1 class="text-[28px] font-bold text-center mt-10">NEW ARRIVALS</h1>
+
+    <!--grid-->
+    <div
+      class="grid-layout grid-cols-4 grid-rows-custom mt-10 border-4 gap-x-6 gap-y-20 w-full translate-y-10"
+    >
+      <!--Second header-->
+
+      <div class="group1 relative w-full overflow-hidden">
+        <div
+          id="carousel"
+          class="flex transition-transform duration-1000 ease-in-out"
+        >
+          <!-- Slide 1 with content -->
+          <div class="relative w-full flex-shrink-0">
+            <img
+              src="../../img/img-product/new/1-group.jpg"
+              class="w-full"
+              alt="New Fall Collection"
+            />
+            <div
+              class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center group"
+            >
+              <div
+                class="text-center text-white transition duration-500 opacity-0 group-hover:opacity-100"
+              >
+                <h2 class="text-4xl font-bold">New Fall Collection</h2>
+                <p class="mt-4 text-lg">
+                  Discover our latest styles for the chilly season. Cozy up with
+                  trending fall fashion!
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 with content -->
+          <div class="relative w-full flex-shrink-0">
+            <img
+              src="../../img/img-product/new/3-group.jpg"
+              class="w-full"
+              alt="Casual Essentials"
+            />
+            <div
+              class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center group"
+            >
+              <div
+                class="text-center text-white transition duration-500 opacity-0 group-hover:opacity-100"
+              >
+                <h2 class="text-4xl font-bold">Casual Essentials</h2>
+                <p class="mt-4 text-lg">
+                  Explore our casual collection, perfect for everyday wear with
+                  comfort and style.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 3 with content -->
+          <div class="relative w-full flex-shrink-0">
+            <img
+              src="../../img/img-product/new/4-group.jpg"
+              class="w-full"
+              alt="Business Attire"
+            />
+            <div
+              class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center group"
+            >
+              <div
+                class="text-center text-white transition duration-500 opacity-0 group-hover:opacity-100"
+              >
+                <h2 class="text-4xl font-bold">Business Attire</h2>
+                <p class="mt-4 text-lg">
+                  Upgrade your work wardrobe with our sleek and sophisticated
+                  business outfits.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 4 with content -->
+          <div class="relative w-full flex-shrink-0">
+            <img
+              src="../../img/img-product/new/5-group.jpg"
+              class="w-full"
+              alt="Party Ready"
+            />
+            <div
+              class="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center group"
+            >
+              <div
+                class="text-center text-white transition duration-500 opacity-0 group-hover:opacity-100"
+              >
+                <h2 class="text-4xl font-bold">Party Ready</h2>
+                <p class="mt-4 text-lg">
+                  Get dressed for the occasion with our exclusive party wear
+                  collection. Shine bright at every event!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Previous & Next buttons -->
+        <button
+          id="prev"
+          class="absolute left-0 top-1/2 -translate-y-1/2 bg-gray-700 bg-opacity-5 hover:bg-rose-700 text-white px-4 py-2 transition duration-300"
+        >
+          Prev
+        </button>
+        <button
+          id="next"
+          class="absolute right-0 top-1/2 -translate-y-1/2 bg-gray-700 bg-opacity-5 hover:bg-rose-700 text-white px-4 py-2 transition duration-300"
+        >
+          Next
+        </button>
+      </div>
+
+      <!--Content 1 -->
+      <div class="group1-content flex flex-col text-center">
+        <h1 class="font-bold text-3xl text-centermb-4">ELEVATE YOUR ESSENCE</h1>
+
+        <p class="mt-4">
+          Step into a new era of fashion, curated for the modern icon in you.
+        </p>
+
+        <button
+          class="mt-7 font-semibold underline underline-offset-8 decoration-rose-700"
+        >
+          Shop Now
+        </button>
+      </div>
+
+      <!--Products-->
+      <div class="img1">
+        <button class="text-left w-full">
+          <div
+            class="bg-[url('./img/img-product/new/img10.jpg')] bg-cover bg-center w-full h-[330px]"
+          ></div>
+          <div class="mt-[10px]">
+            <p class="text-[17px]">Ankle Column Skirt</p>
+            <span class="font-bold text-[18px]">$28.00</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="img2">
+        <button class="text-left w-full">
+          <div
+            class="bg-[url('./img/img-product/Men/img1.jpg')] bg-cover bg-center w-full h-[330px]"
+          ></div>
+          <div class="mt-[10px]">
+            <p class="text-[17px]">Men Denim Jacket</p>
+            <span class="font-bold text-[17px]">$39.00</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="img3">
+        <button class="text-left w-full">
+          <div
+            class="bg-[url('./img/img-product/new/couple.jpg')] bg-cover bg-center w-full h-[330px]"
+          ></div>
+          <div class="mt-[10px]">
+            <p class="text-[17px]">Curve Neck t-shirt</p>
+            <span class="font-bold text-[17px]">$19.00</span>
+          </div>
+        </button>
+      </div>
+
+      <div class="img4">
+        <button class="text-left w-full">
+          <div
+            class="bg-[url('./img/img-product/Women/img9.jpg')] bg-cover bg-top w-full h-[330px]"
+          ></div>
+          <div class="mt-[10px]">
+            <p class="text-[17px]">Women Denim Jeans</p>
+            <span class="font-bold text-[17px]">$49.00</span>
+          </div>
+        </button>
+      </div>
+
+      <!--Section - 01 -->
+      <div class="content1 flex flex-col justify-center text-center h-[400px]">
+        <h1 class="font-bold text-3xl text-center mb-4">STYLE REDEFINED</h1>
+        <p class="mt-4">
+          A new season of fashion begins, elevated with timeless elegance and
+          modern sophistication, crafted to inspire confidence.
+        </p>
+        <button
+          class="mt-7 font-semibold underline underline-offset-8 decoration-rose-700"
+        >
+          Shop Now
+        </button>
+      </div>
+
+      <div
+        class="women bg-orange-300 bg-[url('./img/img-product/new/couple-3.jpg')] bg-cover bg-no-repeat bg-center"
+      ></div>
+
+      <!--Section-02 -->
+      <div
+        class="men bg-[url('./img/img-product/new/men-2.jpg')] bg-cover bg-orange-500"
+      ></div>
+
+      <div
+        class="content2 bg-amber-30 flex flex-col justify-center text-center h-[400px]"
+      >
+        <h1 class="font-bold text-3xl text-center mb-4">A LEGACY IN MOTION</h1>
+        <p class="mt-4">
+          Our story continues to evolve, blending timeless design with modern
+          innovation. Discover a collection that celebrates heritage while
+          embracing the future
+        </p>
+        <button
+          class="mt-7 font-semibold underline underline-offset-8 decoration-rose-700"
+        >
+          Shop Now
+        </button>
+      </div>
+
+      <!-- <div
+        class="group2 bg-amber-500 bg-[url('./img/img-product/new/women.jpg')] bg-cover bg-no-repeat bg-top flex text-center"
+      ></div> -->
+
+      <!-- <div class="group2 w-full h-full relative flex flex-col">
+            <div class=" w-full h-full bg-[url('./img/img-product/new/women.jpg')] bg-cover bg-top"></div>
+            <div class="absolute left-80 w-auto h-auto">Women Layers </div>
+        </div> -->
+
+      <div class="slide">
+        <h1 class="text-[28px] font-bold text-center mt-10">MORE TO EXPLORE</h1>
+        <div class="overflow-x-auto whitespace-nowrap py-4 mt-14">
+          <div class="flex space-x-6">
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/new/couple-2.jpg')] w-64 h-64 bg-cover bg-top"
+              ></div>
+              <p class="text-center font-bold mt-2">POLO T-SHIRTS</p>
+            </div>
+
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/Women/img6.jpg')] w-64 h-64 bg-cover bg-top"
+              ></div>
+              <p class="text-center font-bold mt-2">EMBROIDERED LEHENGAS</p>
+            </div>
+
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/Women/img2.jpg')] w-64 h-64 bg-cover bg-top"
+              ></div>
+              <p class="text-center font-bold mt-2">WOMEN FORMAL</p>
+            </div>
+
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/new/couple-4.jpg')] w-64 h-64 bg-cover bg-center"
+              ></div>
+              <p class="text-center font-bold mt-2">UNISEX COATS</p>
+            </div>
+
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/new/men.jpg')] w-64 h-64 bg-cover bg-center"
+              ></div>
+              <p class="text-center font-bold mt-2">LEATHER JACKETS</p>
+            </div>
+
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/Men/img3.jpg')] w-64 h-64 bg-cover bg-center"
+              ></div>
+              <p class="text-center font-bold mt-2">T-SHIRT & SHIRTS</p>
+            </div>
+
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/Men/img10.jpg')] w-64 h-64 bg-cover bg-center"
+              ></div>
+              <p class="text-center font-bold mt-2">WESTERN DENIM JEANS</p>
+            </div>
+
+            <div class="inline-block">
+              <div
+                class="bg-[url('./img/img-product/new/2-group.jpg')] w-64 h-64 bg-cover bg-center"
+              ></div>
+              <p class="text-center font-bold mt-2">LONG SLEEVE T-SHIRTS</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--Footer-->
+      <div class="footer">
+<footer style="background-color: #111827; color: #e5e7eb; padding: 3rem 1rem;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 2rem;">
+
+    <!-- Logo & About -->
+    <div style="flex: 1 1 250px;">
+      <h2 style="font-size: 1.5rem; font-weight: bold; color: white; margin-bottom: 1rem;">Fashion</h2>
+      <p style="color: #9ca3af;">Trendy and stylish clothing for men, women, and kids. Stay fashionable every day.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div style="flex: 1 1 150px;">
+      <h3 style="font-size: 1rem; font-weight: bold; color: white; margin-bottom: 1rem;">Quick Links</h3>
+      <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Home</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Shop</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">About Us</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Service -->
+    <div style="flex: 1 1 150px;">
+      <h3 style="font-size: 1rem; font-weight: bold; color: white; margin-bottom: 1rem;">Customer Service</h3>
+      <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Shipping</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Returns</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">FAQ</a></li>
+        <li><a href="#" style="color: #e5e7eb; text-decoration: none;">Support</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter & Social -->
+    <div style="flex: 1 1 250px;">
+      <h3 style="font-size: 1rem; font-weight: bold; color: white; margin-bottom: 1rem;">Subscribe</h3>
+      <p style="color: #9ca3af; margin-bottom: 1rem;">Get updates on new arrivals and exclusive offers.</p>
+      <form style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+        <input type="email" placeholder="Your email" style="flex: 1; padding: 0.5rem; border-radius: 0.375rem; border: none;">
+        <button style="background-color: #b41313; color: white; padding: 0.5rem 1rem; border-radius: 0.375rem; border: none; cursor: pointer;">Subscribe</button>
+      </form>
+
+      <!-- Social Media Images -->
+      <div style="display: flex; gap: 0.5rem; margin-top: 1.5rem;">
+        <a href="#"><img src="/src/img/facebook.png" alt="Facebook" style="width: 20px; cursor: pointer;"></a>
+        <a href="#"><img src="/src/img/instagram.png" alt="Instagram" style="width: 20px; cursor: pointer;"></a>
+        <a href="#"><img src="/src/img/youtube.png" alt="Twitter" style="width: 20px;  cursor: pointer;"></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div style="margin-top: 3rem; border-top: 1px solid #374151; padding-top: 1.5rem; text-align: center; color: #6b7280; font-size: 0.875rem;">
+    &copy; 2025 Fashion. All rights reserved.
+  </div>
+</footer>
+ 
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
